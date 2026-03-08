@@ -1,0 +1,19 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+
+  "files.autoSave": "onFocusChange",
+
+  "editor.tabSize": 2,
+
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+
+  "vue.features.codeActions.enable": true,
+  "vue.server.hybridMode": true
+}

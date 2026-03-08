@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color: #1f2937;
+    background:
+      radial-gradient(circle at top left, rgba(245, 158, 11, 0.18), transparent 38%),
+      radial-gradient(circle at top right, rgba(15, 118, 110, 0.14), transparent 32%),
+      linear-gradient(180deg, #faf7f2 0%, #f4f1ea 100%);
+    font-family: theme('fontFamily.body');
+  }
+
+  body {
+    @apply min-h-screen bg-fog text-ink antialiased;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    @apply outline-none;
+  }
+}
+
+@layer components {
+  .panel-card {
+    @apply rounded-3xl border border-white/60 bg-white/80 p-5 shadow-panel backdrop-blur;
+  }
+
+  .panel-title {
+    @apply font-display text-lg font-semibold text-slate-900;
+  }
+
+  .section-kicker {
+    @apply text-xs font-semibold uppercase tracking-[0.24em] text-lagoon;
+  }
+
+  .summary-card {
+    @apply rounded-2xl border border-slate-200/80 bg-slate-50/85 p-4;
+  }
+
+  .summary-label {
+    @apply text-sm text-slate-500;
+  }
+
+  .summary-value {
+    @apply mt-2 font-display text-2xl font-semibold text-slate-900;
+  }
+
+  .input-label {
+    @apply mb-1 block text-sm font-semibold text-slate-700;
+  }
+
+  .text-input,
+  .select-input,
+  .text-area {
+    @apply w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800 transition focus:border-lagoon focus:ring-2 focus:ring-lagoon/10;
+  }
+
+  .text-area {
+    @apply min-h-[108px] resize-y;
+  }
+
+  .field-error {
+    @apply mt-1 text-xs font-medium text-rose-600;
+  }
+
+  .primary-button {
+    @apply inline-flex items-center justify-center rounded-2xl bg-lagoon px-4 py-3 text-sm font-semibold text-white transition hover:bg-teal-700 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .secondary-button {
+    @apply inline-flex items-center justify-center rounded-2xl border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-slate-700 transition hover:border-slate-400 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .data-table {
+    @apply min-w-full border-separate border-spacing-0 overflow-hidden text-left text-sm;
+  }
+
+  .data-table thead th {
+    @apply border-b border-slate-200 bg-slate-50 px-4 py-3 text-xs font-semibold uppercase tracking-wide text-slate-500;
+  }
+
+  .data-table tbody td {
+    @apply border-b border-slate-100 px-4 py-3 align-top text-slate-700;
+  }
+}

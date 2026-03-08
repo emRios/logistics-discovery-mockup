@@ -1,0 +1,58 @@
+import type { ClientAccount } from '@/types/models';
+
+export const mockClients: ClientAccount[] = [
+  {
+    code: 'ferreteria_centro',
+    nameKey: 'ferreteria_centro',
+    cityKey: 'ciudad_guatemala',
+    segmentKey: 'ferreteria',
+    executiveKey: 'ana_reyes',
+    channelKey: 'mostrador',
+    creditStatus: 'open',
+  },
+  {
+    code: 'constru_red',
+    nameKey: 'constru_red',
+    cityKey: 'mixco',
+    segmentKey: 'construccion',
+    executiveKey: 'diego_mora',
+    channelKey: 'campo',
+    creditStatus: 'review',
+  },
+  {
+    code: 'electro_norte',
+    nameKey: 'electro_norte',
+    cityKey: 'villa_nueva',
+    segmentKey: 'electrico',
+    executiveKey: 'luisa_perez',
+    channelKey: 'mayorista',
+    creditStatus: 'open',
+  },
+  {
+    code: 'industrial_siete',
+    nameKey: 'industrial_siete',
+    cityKey: 'escuintla',
+    segmentKey: 'construccion',
+    executiveKey: 'diego_mora',
+    channelKey: 'mayorista',
+    creditStatus: 'hold',
+  },
+  {
+    code: 'hogar_plus',
+    nameKey: 'hogar_plus',
+    cityKey: 'antigua',
+    segmentKey: 'retail',
+    executiveKey: 'ana_reyes',
+    channelKey: 'mostrador',
+    creditStatus: 'open',
+  },
+  {
+    code: 'maestro_total',
+    nameKey: 'maestro_total',
+    cityKey: 'chimaltenango',
+    segmentKey: 'ferreteria',
+    executiveKey: 'luisa_perez',
+    channelKey: 'campo',
+    creditStatus: 'review',
+  },
+];
